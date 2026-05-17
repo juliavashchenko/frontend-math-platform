@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="js_logic/src/script.js?v=1" defer></script>
+
+    <title>Mathematic platform for learning</title>
+</head>
+
+<body>
+
+    <header id="main_header">
+        <nav id="header_nav">
+            <a href="login.html" id="login_link">
+                <img src="assets/images/login_icon.png" alt="Вхід/Реєстрація" height="50">
+            </a>
+        </nav>
+        <a href="index.html" id="header_logo">
+            <img src="assets/images/emblem.png" alt="Головна" height="50">
+        </a>
+    </header>
+
+    <main>
+        <form class="login" id="login_form">
+            <div id="message_box"></div>
+
+            <label for="login_input">Логін:</label>
+            <input id="login_input" type="text">
+
+            <label for="password_input">Пароль:</label>
+            <input id="password_input" type="password">
+
+            <div>
+                <input type="radio" id="role_student" name="role" value="student" checked>
+                <label for="role_student">Учень</label>
+
+                <input type="radio" id="role_teacher" name="role" value="teacher">
+                <label for="role_teacher">Вчитель</label>
+            </div>
+
+            <div class="login_btn_row">
+                <button id="login_button" type="button" class="button">Увійти</button>
+                <button id="register_button" type="button" class="button">Зареєструватися</button>
+            </div>
+        </form>
+    </main>
+
+
+</body>
+
+</html>

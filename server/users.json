@@ -1,0 +1,92 @@
+[
+  {
+    "username": "kovalenko_t",
+    "password_plain": "teacher123",
+    "password": "$2b$10$ai/k1e76tJkPvAAJNpETZ.5jmqJ74VKqwyeX2oR5s2mofzd1MBurG",
+    "role": "teacher"
+  },
+  {
+    "username": "bondar_o",
+    "password_plain": "bondar2024",
+    "password": "$2b$10$hYFkaD7LFx6FcExqjPEs4e67IPeWItlfxV6vC52foHG3YvHu7h66q",
+    "role": "teacher"
+  },
+  {
+    "username": "melnyk_v",
+    "password_plain": "melnyk111",
+    "password": "$2b$10$QhcIRM.Dx5Em9YajsB.x5.BHfe8JlW5vFK2wh.JfikKziGK6b6ULi",
+    "role": "teacher"
+  },
+  {
+    "username": "savchenko_n",
+    "password_plain": "savchenko99",
+    "password": "$2b$10$aBf028rKTN.0vCIO/WMF4uUityV3EwLqy0ZhpkWyreqmsiPncpZQa",
+    "role": "teacher"
+  },
+  {
+    "username": "lysenko_i",
+    "password_plain": "lysenko55",
+    "password": "$2b$10$GgYxr8vA.en1YSvO/SXmneII.qxHEglreh5b4CTXZWd/pl3KT6prK",
+    "role": "teacher"
+  },
+  {
+    "username": "petryk_m",
+    "password_plain": "petryk2010",
+    "password": "$2b$10$oAib9EW7YIETF8qpCL9Cv.xXzoA5bIeM98Ac/j2qEh4frodh.fG5u",
+    "role": "student"
+  },
+  {
+    "username": "daryna_k",
+    "password_plain": "dasha1234",
+    "password": "$2b$10$sIJus2R7JUWIza0SRmnMcuaKC9Fayh4T6iGRq6mNX4F0nLrIwPzb6",
+    "role": "student"
+  },
+  {
+    "username": "serhiy_b",
+    "password_plain": "serhiy777",
+    "password": "$2b$10$qm3xhoWPKPEUXXii3Uso9uG7Jw/FCdwbBIV2y.fVjTLxbOcJtYMli",
+    "role": "student"
+  },
+  {
+    "username": "oksana_h",
+    "password_plain": "oksana321",
+    "password": "$2b$10$wnuqeGqp0h.cYEzgfyFp2Oi41cqW5Y4gWU6J8FI.3AV9sy.3S4.6u",
+    "role": "student"
+  },
+  {
+    "username": "mykola_z",
+    "password_plain": "mykola456",
+    "password": "$2b$10$oEMr138W7BYhrvQiVSqlqe8fOkjm6CPkB24WnIVLaWAcbTVjfZHLS",
+    "role": "student"
+  },
+  {
+    "username": "sofia_p",
+    "password_plain": "sofia2009",
+    "password": "$2b$10$RkJ5tssDUPvGTHvTeT0US.IFqc6PcHfHmwY96VSr5OB/2OpE8BeC.",
+    "role": "student"
+  },
+  {
+    "username": "andriy_f",
+    "password_plain": "andriy888",
+    "password": "$2b$10$CLUycHRBMqx2LhTIgIFrXO25c5LaFSb3.HIbqN0vvGM8E.JNPaqiK",
+    "role": "student"
+  },
+  {
+    "username": "iryna_l",
+    "password_plain": "iryna2011",
+    "password": "$2b$10$oGGt/GKdC53ySqvjwBlQTuwKZkVGMXbTqIQElQ5.VhwsfeUkhYN3C",
+    "role": "student"
+  },
+  {
+    "username": "vasyl_s",
+    "password_plain": "vasyl999",
+    "password": "$2b$10$8G12sbVznLLsRGiAghyfauy9lAfmH1TfO5pZ6eADn972iaVzhyhT2",
+    "role": "student"
+  },
+  {
+    "username": "natalia_d",
+    "password_plain": "natalia000",
+    "password": "$2b$10$Nzub2Uz1vnI5e1NSQsllHefB/.hjUBGQSAFLVvfwKVL6cKUJajdF2",
+    "role": "student"
+  }
+]

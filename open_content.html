@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css">
+    <title>Mathematic platform for learning</title>
+</head>
+
+<body>
+
+    <header id="main_header">
+        <nav id="header_nav">
+            <a href="login.html" id="login_link">
+                <img src="assets/images/login_icon.png" alt="Вхід/Реєстрація" height="50">
+            </a>
+            <div class="dropdown" id="user_profile_dropdown">
+                <a href="#" class="profile_btn">Мій профіль</a>
+                <ul class="dropdown_content profile_menu">
+                    <li class="user_info_li">
+                        <strong>Логін:</strong> <span id="display_username">...</span><br>
+                        <strong>Роль:</strong> <span id="display_role">...</span>
+                    </li>
+                    <li id="edit_profile_li">
+                        <a href="#" id="edit_profile_btn">Редагувати анкету</a>
+                    </li>
+                    <li>
+                        <a href="#" id="logout_button">Вийти з акаунта</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <a href="index.html" id="header_logo">
+            <img src="assets/images/emblem.png" alt="Головна" height="50">
+        </a>
+    </header>
+
+    <main>
+        <div id="button_container">
+            <div class="dropdown">
+                <a href="#">Тести</a>
+                <ul class="dropdown_content">
+                    <li><a href="#">1–4 клас</a></li>
+                    <li><a href="#">5–7 клас</a></li>
+                    <li><a href="#">7–9 клас</a></li>
+                    <li><a href="#">10–11 клас</a></li>
+                </ul>
+            </div>
+            <a href="all_teacher.html" id="all_teacher_button">Всі вчителі</a>
+        </div>
+
+        <aside id="side_menu">
+            <ol>
+                <li><a href="open_content.html">1 клас</a></li>
+                <li><a href="open_content.html">2 клас</a></li>
+                <li><a href="open_content.html">3 клас</a></li>
+                <li><a href="open_content.html">4 клас</a></li>
+                <li><a href="open_content.html">5 клас</a></li>
+                <li><a href="open_content.html">6 клас</a></li>
+                <li><a href="open_content.html">7 клас</a></li>
+                <li><a href="open_content.html">8 клас</a></li>
+                <li><a href="open_content.html">9 клас</a></li>
+                <li><a href="open_content.html">10 клас</a></li>
+                <li><a href="open_content.html">11 клас</a></li>
+            </ol>
+        </aside>
+
+        <div class="content_box">
+            <h2>Вступ до дробів</h2>
+            <p>Базові правила роботи з чисельниками та знаменниками.</p>
+            <div class="video_wrapper">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+            </div>
+        </div>
+
+        <div class="content_box">
+            <h2>Також варті уваги:</h2>
+            <ul>
+                <li><a href="#"><strong>Початкова арифметика:</strong> Додавання, віднімання, таблиця множення.</a></li>
+                <li><a href="#"><strong>Робота з дробами:</strong> Звичайні та десяткові дроби, відсотки, пропорції.</a>
+                </li>
+                <li><a href="#"><strong>Алгебра:</strong> Лінійні та квадратні рівняння, функції, графіки.</a></li>
+                <li><a href="#"><strong>Геометрія:</strong> Планіметрія (фігури на площині), теорема Піфагора.</a></li>
+                <li><a href="#"><strong>Підготовка до НМТ:</strong> Комплексні тести та розбір складних задач від наших
+                        вчителів.</a></li>
+            </ul>
+        </div>
+
+    </main>
+
+    <div class="modal_overlay" id="teacher_modal_overlay" style="display:none;">
+        <div class="modal_box">
+            <h2 class="modal_title">Анкета вчителя</h2>
+            <p class="modal_subtitle">Заповніть інформацію про себе. Ці дані побачать учні.</p>
+
+            <div class="modal_message" id="modal_message"></div>
+
+            <div class="modal_field">
+                <label for="teacher_fullname">Повне ім'я *</label>
+                <input type="text" id="teacher_fullname" placeholder="Наприклад: Іван Петрович Франко">
+            </div>
+
+            <div class="modal_field">
+                <label for="teacher_subject">Предмет</label>
+                <input type="text" id="teacher_subject" placeholder="Наприклад: Алгебра, Геометрія">
+            </div>
+
+            <div class="modal_field">
+                <label for="teacher_bio">Про себе</label>
+                <textarea id="teacher_bio" placeholder="Розкажіть про свій досвід та методику..."></textarea>
+            </div>
+
+            <div class="modal_field">
+                <label>Фото профілю</label>
+                <div id="photo_placeholder">Натисніть, щоб обрати фото</div>
+                <img id="photo_preview" src="" alt="Прев'ю">
+                <input type="file" id="teacher_photo" accept="image/*">
+                <div id="photo_filename">Файл не обрано</div>
+            </div>
+
+            <div class="modal_field">
+                <div class="modal_checkbox_row">
+                    <input type="checkbox" id="teacher_visible">
+                    <label for="teacher_visible">Показувати мій профіль учням</label>
+                </div>
+            </div>
+
+            <div class="modal_actions">
+                <button class="modal_btn modal_btn_primary" id="modal_save_btn">Зберегти і продовжити</button>
+                <button class="modal_btn modal_btn_secondary" id="modal_skip_btn">Пропустити</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="js_logic/src/script.js" defer></script>
+
+</body>
+
+</html>

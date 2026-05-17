@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css">
+    <title>Mathematic platform for learning</title>
+</head>
+
+<body>
+
+    <header id="main_header">
+        <nav id="header_nav">
+            <a href="login.html" id="login_link">
+                <img src="assets/images/login_icon.png" alt="Вхід/Реєстрація" height="50">
+            </a>
+            <div class="dropdown" id="user_profile_dropdown">
+                <a href="#" class="profile_btn">Мій профіль</a>
+                <ul class="dropdown_content profile_menu">
+                    <li class="user_info_li">
+                        <strong>Логін:</strong> <span id="display_username">...</span><br>
+                        <strong>Роль:</strong> <span id="display_role">...</span>
+                    </li>
+                    <li id="edit_profile_li">
+                        <a href="#" id="edit_profile_btn">Редагувати анкету</a>
+                    </li>
+                    <li>
+                        <a href="#" id="logout_button">Вийти з акаунта</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <a href="index.html" id="header_logo">
+            <img src="assets/images/emblem.png" alt="Головна" height="50">
+        </a>
+    </header>
+
+    <main class="dashboard_container">
+        <section class="course_form_section">
+            <h2>Створити новий курс</h2>
+            <form id="create_course_form" class="dashboard_form">
+                <div class="form_group">
+                    <label>Назва курсу</label>
+                    <input type="text" id="course_title" placeholder="Наприклад: Множення дробів" required
+                        spellcheck="false">
+                </div>
+
+                <div class="form_group">
+                    <label>Цільовий клас (1-11)</label>
+                    <select id="course_grade" required>
+                        <option value="" disabled selected>Оберіть клас</option>
+                        <script>
+                            for (let i = 1; i <= 11; i++) document.write(`<option value="${i}">${i} клас</option>`);
+                        </script>
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label>Опис курсу</label>
+                    <textarea id="course_description" rows="4" placeholder="Детально розкажіть, про що цей курс..."
+                        required spellcheck="false"></textarea>
+                </div>
+
+                <div class="form_group">
+                    <label>Посилання на YouTube відео <span class="hint">(необов'язково)</span></label>
+                    <input type="text" id="course_youtube" placeholder="https://www.youtube.com/watch?v=..."
+                        spellcheck="false">
+                </div>
+
+                <button type="submit" class="submit_course_btn">Опублікувати курс</button>
+                <div id="course_form_msg"></div>
+            </form>
+        </section>
+
+        <section class="teacher_courses_section">
+            <h2>Мої опубліковані курси</h2>
+            <div class="courses_grid" id="teacher_courses_container">
+                <p class="loading_text">Завантаження ваших курсів...</p>
+            </div>
+        </section>
+    </main>
+
+
+
+    <div class="modal_overlay" id="teacher_modal_overlay" style="display:none;">
+        <div class="modal_box">
+            <h2 class="modal_title">Анкета вчителя</h2>
+            <p class="modal_subtitle">Заповніть інформацію про себе. Ці дані побачать учні.</p>
+
+            <div class="modal_message" id="modal_message"></div>
+
+            <div class="modal_field">
+                <label for="teacher_fullname">Повне ім'я *</label>
+                <input type="text" id="teacher_fullname" placeholder="Наприклад: Іван Петрович Франко">
+            </div>
+
+            <div class="modal_field">
+                <label for="teacher_subject">Предмет</label>
+                <input type="text" id="teacher_subject" placeholder="Наприклад: Алгебра, Геометрія">
+            </div>
+
+            <div class="modal_field">
+                <label for="teacher_bio">Про себе</label>
+                <textarea id="teacher_bio" placeholder="Розкажіть про свій досвід та методику..."></textarea>
+            </div>
+
+            <div class="modal_field">
+                <label>Фото профілю</label>
+                <div id="photo_placeholder">Натисніть, щоб обрати фото</div>
+                <img id="photo_preview" src="" alt="Прев'ю">
+                <input type="file" id="teacher_photo" accept="image/*">
+                <div id="photo_filename">Файл не обрано</div>
+            </div>
+
+            <div class="modal_field">
+                <div class="modal_checkbox_row">
+                    <input type="checkbox" id="teacher_visible">
+                    <label for="teacher_visible">Показувати мій профіль учням</label>
+                </div>
+            </div>
+
+            <div class="modal_actions">
+                <button class="modal_btn modal_btn_primary" id="modal_save_btn">Зберегти і продовжити</button>
+                <button class="modal_btn modal_btn_secondary" id="modal_skip_btn">Пропустити</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js_logic/src/script.js" defer></script>
+</body>
+
+</html>
